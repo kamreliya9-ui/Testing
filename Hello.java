@@ -2,7 +2,7 @@ public class Hello {
 
     public static void main(String[] args) {
         // Simple console output
-        System.out.println("Hello, World!");
+        System.out.println("Hello, Smart Git!");
 
         // Basic variables
         String user = "Developer";
